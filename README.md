@@ -15,6 +15,19 @@ The seed first runs those notes while `noteEnabled` is off, which records two sk
 
 Staff can run the office. Staff cannot edit roles and cannot delete users. Those two actions stay with an admin, and the server actions refuse them for a staff session.
 
+Website: https://imrandev.bd
+
+## Features
+
+- **Typed body word.** The person types the word. There is no region menu and no sitting counter.
+- **Olive minute chip.** Minutes render as a chip on linen, in light and in dark.
+- **BODY_NOTE.** The job files the minutes and the body word. A whole-word pain match also files the share line.
+- **noteEnabled.** Off means the job status is skipped and stored lines stay put. On means the job writes.
+- **Plain and share views.** Plain notes have a filing and no share line. The share view lists notes that carry the sentence.
+- **CSV.** Download your rows, or, with permission, every row on the install.
+- **Roles.** Admin, staff, and member. Staff cannot edit roles or delete users. The server actions refuse those requests.
+- **Journal.** Published posts explain the chip, the whole word, and why the share line is not a plan.
+
 ## Stack
 
 Next.js 15 App Router, TypeScript, Tailwind CSS, Prisma, SQLite at `prisma/dev.db`, bcryptjs, and jose (HS256 httpOnly JWT) with middleware. Roles are ADMIN, STAFF, and USER. The only job type is `BODY_NOTE`.
